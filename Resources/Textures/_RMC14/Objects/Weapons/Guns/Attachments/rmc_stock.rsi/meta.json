@@ -1,7 +1,7 @@
 {
   "version": 1,
   "license": "CC-BY-SA-3.0",
-  "copyright": "ak4047_stock, l83a2_a, m54c-solid, m54c-col, and smartgun_harness by @noctyrnal (GitHub). L83A3, L24, and L24B by @RavenCaat (GitHub). l49-stock and pcac variants by @TadJohnson00 (GitHub).",
+  "copyright": "ak4047_stock, l83a2_a, m54c-solid, m54c-col, and smartgun_harness by @noctyrnal (GitHub). L83A3, L24, and L24B by @RavenCaat (GitHub). br10, cr16, l49, and pcac stocks by @TadJohnson00 (GitHub).",
   "size": {
     "x": 32,
     "y": 32
@@ -12,6 +12,18 @@
     },
     {
       "name": "ak4047_stock-on"
+    },
+    {
+      "name": "br10_solid"
+    },
+    {
+      "name": "cr16_collapsible"
+    },
+    {
+      "name": "cr16_collapsible-on"
+    },
+    {
+      "name": "cr16_solid"
     },
     {
       "name": "L24"
@@ -63,15 +75,6 @@
     },
     {
       "name": "smartgun_harness_a-on"
-    },
-    {
-      "name": "cr16_collapsible"
-    },
-    {
-      "name": "cr16_collapsible-on"
-    },
-    {
-      "name": "cr16_solid"
     }
   ]
 }
